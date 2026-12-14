@@ -1,0 +1,3 @@
+RewriteEngine On
+RewriteRule ^index\.html$ ?controller=Home&action=index [L]
+RewriteRule ^admin$ ?controller=Admin&action=index [L]
