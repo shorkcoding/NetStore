@@ -18,11 +18,10 @@
 </head>
 <body>
     <?php require_once "header.php"; ?>
+    <main class="container py-4"> 
     <?php require_once "route.php"; ?>
+    <?php require_once "cart.php"; ?>
+    </main>
     <?php require_once "footer.php"; ?>
-    <!-- Bootstrap 5 JS Bundle -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="/public/js/data.js"></script>
-    <script src="/public/js/app.js"></script>
 </body>
 </html>
