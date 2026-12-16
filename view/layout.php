@@ -16,6 +16,8 @@
     <!-- Custom Styles -->
     <link href="/NetShop_MVC/public/css/style.css" rel="stylesheet">
 </head>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="/NetShop_MVC/public/js/app.js"></script>
 <body>
     <?php require_once "header.php"; ?>
     <main class="container py-4"> 
