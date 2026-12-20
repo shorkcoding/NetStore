@@ -1,4 +1,5 @@
 <?php
+ob_start();
 session_start();
 
 require_once "config/db.php";
@@ -15,4 +16,8 @@ if (isset($_GET["controller"], $_GET["action"])) {
     $action = "index";
 }
 
-require_once "view/layout.php";
+if (strpos($controller, "Admin") !== false) {
+    require_once "view/admin/layout.php";
+} else {
+    require_once "view/layout.php";
+}
